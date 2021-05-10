@@ -6,4 +6,4 @@ Here is my documentation.
 --- | --- | --- | --- |
 | Description1 | Desription2 | Description3 | Description4 |
 
-![image]
+![This is a Jagoda w Czapce](https://github.com/Jagodzia/technical-writing-course1-lesniewska/blob/main/JagodawCzapce.png)
