@@ -19,3 +19,5 @@ Steps:
 
 [jankowiak.jagoda@gmail.com](mailto:jankowiak.jagoda@gmail.com)
 
+[Youtube video](https://github.com/Jagodzia/technical-writing-course1-lesniewska/blob/main/yt_course)
+
