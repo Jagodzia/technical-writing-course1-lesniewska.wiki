@@ -21,3 +21,10 @@ Steps:
 
 [Youtube video](https://github.com/Jagodzia/technical-writing-course1-lesniewska/blob/main/yt_course)
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+<img src="https://www.youtube.com/watch?v=Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+</a>
+</div>
+
+
