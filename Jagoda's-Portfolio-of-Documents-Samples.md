@@ -7,3 +7,10 @@ Here is my documentation.
 | Description1 | Desription2 | Description3 | Description4 |
 
 ![This is a Jagoda w Czapce](https://github.com/Jagodzia/technical-writing-course1-lesniewska/blob/main/JagodawCzapce.png)
+
+Steps:
+1. Uno
+1. Dos
+1. Tres
+
+[jankowiak.jagoda@gmail.com](mailto:jankowiak.jagoda@gmail.com)
